@@ -1,0 +1,17 @@
+# Container
+testbed/
+
+# Maven
+target/
+dependency-reduced-pom.xml
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Output
+result.json
